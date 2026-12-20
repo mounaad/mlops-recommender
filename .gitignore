@@ -2,6 +2,12 @@
 # On ignore le contenu des dossiers, mais pas les dossiers eux-mêmes
 data/raw/*
 !data/raw/.gitkeep
+!data/raw/
+data/raw/*
+!data/raw/ml-1m/
+data/raw/ml-1m/*
+!data/raw/ml-1m/*.dvc
+!data/raw/ml-1m/.gitignore
 data/processed/*
 !data/processed/.gitkeep
 # Ne PAS ignorer les métadonnées et fichiers pointeurs DVC
