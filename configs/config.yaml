@@ -2,7 +2,7 @@
 data:
   raw_path: "data/raw/ml-1m/ratings.dat"
   processed_path: "data/processed/ratings_clean.csv"
-  test_size: 0.2
+  test_size: 0.25
   random_seed: 42
 
 model:

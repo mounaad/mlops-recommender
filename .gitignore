@@ -29,3 +29,5 @@ __pycache__/
 *.pyc
 # Jupyter
 .ipynb_checkpoints/
+mlflow.db
+mlruns/
